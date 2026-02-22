@@ -1,0 +1,16 @@
+{
+  "name": "webscrapping",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.41.0",
+    "tesseract.js": "^7.0.0"
+  }
+}
